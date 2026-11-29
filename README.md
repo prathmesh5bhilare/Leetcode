@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0001-two-sum) |
 | [0035-search-insert-position](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0035-search-insert-position) |
 | [0169-majority-element](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0268-missing-number) |
@@ -12,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0349-intersection-of-two-arrays) |
