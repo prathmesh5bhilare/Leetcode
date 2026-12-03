@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0001-two-sum) |
+| [0013-roman-to-integer](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0013-roman-to-integer) |
 | [0073-set-matrix-zeroes](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0169-majority-element](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0229-majority-element-ii) |
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0048-rotate-image) |
 | [0268-missing-number](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0268-missing-number) |
 ## Binary Search
@@ -82,4 +84,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0118-pascals-triangle](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0119-pascals-triangle-ii) |
+## String
+|  |
+| ------- |
+| [0013-roman-to-integer](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0013-roman-to-integer) |
 <!---LeetCode Topics End-->
