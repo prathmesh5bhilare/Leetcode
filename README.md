@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0054-spiral-matrix) |
+| [1910-remove-all-occurrences-of-a-substring](https://github.com/prathmesh5bhilare/Leetcode/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/prathmesh5bhilare/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Matrix
 |  |
@@ -105,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0013-roman-to-integer) |
 | [0125-valid-palindrome](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0344-reverse-string) |
+| [1910-remove-all-occurrences-of-a-substring](https://github.com/prathmesh5bhilare/Leetcode/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## Binary Indexed Tree
 |  |
 | ------- |
@@ -125,4 +127,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0493-reverse-pairs](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0493-reverse-pairs) |
+## Stack
+|  |
+| ------- |
+| [1910-remove-all-occurrences-of-a-substring](https://github.com/prathmesh5bhilare/Leetcode/tree/master/1910-remove-all-occurrences-of-a-substring) |
 <!---LeetCode Topics End-->
