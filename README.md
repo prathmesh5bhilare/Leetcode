@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0001-two-sum) |
+| [0014-longest-common-prefix](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0031-next-permutation](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0031-next-permutation) |
 | [0035-search-insert-position](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0035-search-insert-position) |
 | [0048-rotate-image](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0048-rotate-image) |
@@ -105,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0013-roman-to-integer) |
+| [0014-longest-common-prefix](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0125-valid-palindrome](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0344-reverse-string) |
 | [1903-largest-odd-number-in-string](https://github.com/prathmesh5bhilare/Leetcode/tree/master/1903-largest-odd-number-in-string) |
@@ -137,4 +139,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1903-largest-odd-number-in-string](https://github.com/prathmesh5bhilare/Leetcode/tree/master/1903-largest-odd-number-in-string) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
