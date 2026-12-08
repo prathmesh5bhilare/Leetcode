@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0013-roman-to-integer) |
 | [0073-set-matrix-zeroes](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0169-majority-element](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0169-majority-element) |
+| [0205-isomorphic-strings](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0205-isomorphic-strings) |
 | [0229-majority-element-ii](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0349-intersection-of-two-arrays) |
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0125-valid-palindrome](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0125-valid-palindrome) |
+| [0205-isomorphic-strings](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0205-isomorphic-strings) |
 | [0344-reverse-string](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0344-reverse-string) |
 | [1903-largest-odd-number-in-string](https://github.com/prathmesh5bhilare/Leetcode/tree/master/1903-largest-odd-number-in-string) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/prathmesh5bhilare/Leetcode/tree/master/1910-remove-all-occurrences-of-a-substring) |
