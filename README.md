@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0169-majority-element](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0169-majority-element) |
+| [0204-count-primes](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0204-count-primes) |
 | [0229-majority-element-ii](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0349-intersection-of-two-arrays) |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0013-roman-to-integer](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0048-rotate-image) |
+| [0204-count-primes](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0268-missing-number) |
 | [1903-largest-odd-number-in-string](https://github.com/prathmesh5bhilare/Leetcode/tree/master/1903-largest-odd-number-in-string) |
 ## Binary Search
@@ -156,4 +158,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0014-longest-common-prefix) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0204-count-primes) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
