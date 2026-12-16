@@ -126,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0125-valid-palindrome) |
 | [0205-isomorphic-strings](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0205-isomorphic-strings) |
 | [0344-reverse-string](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0344-reverse-string) |
+| [0686-repeated-string-match](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0686-repeated-string-match) |
 | [1903-largest-odd-number-in-string](https://github.com/prathmesh5bhilare/Leetcode/tree/master/1903-largest-odd-number-in-string) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/prathmesh5bhilare/Leetcode/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## Binary Indexed Tree
@@ -192,4 +193,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0700-search-in-a-binary-search-tree](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0700-search-in-a-binary-search-tree) |
+## String Matching
+|  |
+| ------- |
+| [0686-repeated-string-match](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0686-repeated-string-match) |
+## Z Algorithm
+|  |
+| ------- |
+| [0686-repeated-string-match](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0686-repeated-string-match) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0686-repeated-string-match](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0686-repeated-string-match) |
+## Boyer–Moore String-Search Algorithm
+|  |
+| ------- |
+| [0686-repeated-string-match](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0686-repeated-string-match) |
 <!---LeetCode Topics End-->
