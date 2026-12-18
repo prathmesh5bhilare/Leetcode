@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0493-reverse-pairs](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0493-reverse-pairs) |
 | [0540-single-element-in-a-sorted-array](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0540-single-element-in-a-sorted-array) |
+| [0778-swim-in-rising-water](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0778-swim-in-rising-water) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/prathmesh5bhilare/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Hash Table
 |  |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0493-reverse-pairs](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0493-reverse-pairs) |
 | [0540-single-element-in-a-sorted-array](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0540-single-element-in-a-sorted-array) |
+| [0778-swim-in-rising-water](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0778-swim-in-rising-water) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -111,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0073-set-matrix-zeroes) |
+| [0778-swim-in-rising-water](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0778-swim-in-rising-water) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -209,4 +212,28 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0686-repeated-string-match](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0686-repeated-string-match) |
+## Depth-First Search
+|  |
+| ------- |
+| [0778-swim-in-rising-water](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0778-swim-in-rising-water) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0778-swim-in-rising-water](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0778-swim-in-rising-water) |
+## Union-Find
+|  |
+| ------- |
+| [0778-swim-in-rising-water](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0778-swim-in-rising-water) |
+## Minimax
+|  |
+| ------- |
+| [0778-swim-in-rising-water](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0778-swim-in-rising-water) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0778-swim-in-rising-water](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0778-swim-in-rising-water) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [0778-swim-in-rising-water](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0778-swim-in-rising-water) |
 <!---LeetCode Topics End-->
