@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0493-reverse-pairs](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0493-reverse-pairs) |
 | [0540-single-element-in-a-sorted-array](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0778-swim-in-rising-water](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0778-swim-in-rising-water) |
+| [1707-maximum-xor-with-an-element-from-array](https://github.com/prathmesh5bhilare/Leetcode/tree/master/1707-maximum-xor-with-an-element-from-array) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/prathmesh5bhilare/Leetcode/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/prathmesh5bhilare/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Hash Table
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0268-missing-number) |
+| [1707-maximum-xor-with-an-element-from-array](https://github.com/prathmesh5bhilare/Leetcode/tree/master/1707-maximum-xor-with-an-element-from-array) |
 ## Sorting
 |  |
 | ------- |
@@ -168,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0014-longest-common-prefix) |
+| [1707-maximum-xor-with-an-element-from-array](https://github.com/prathmesh5bhilare/Leetcode/tree/master/1707-maximum-xor-with-an-element-from-array) |
 ## Enumeration
 |  |
 | ------- |
