@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0013-roman-to-integer](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0048-rotate-image) |
+| [0062-unique-paths](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0062-unique-paths) |
 | [0204-count-primes](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0268-missing-number) |
 | [1903-largest-odd-number-in-string](https://github.com/prathmesh5bhilare/Leetcode/tree/master/1903-largest-odd-number-in-string) |
@@ -124,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0053-maximum-subarray) |
+| [0062-unique-paths](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0062-unique-paths) |
 | [0118-pascals-triangle](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0152-maximum-product-subarray](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0152-maximum-product-subarray) |
@@ -248,4 +250,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
