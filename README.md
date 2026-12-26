@@ -147,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0205-isomorphic-strings) |
 | [0344-reverse-string](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0344-reverse-string) |
 | [0686-repeated-string-match](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0686-repeated-string-match) |
+| [1021-remove-outermost-parentheses](https://github.com/prathmesh5bhilare/Leetcode/tree/master/1021-remove-outermost-parentheses) |
 | [1903-largest-odd-number-in-string](https://github.com/prathmesh5bhilare/Leetcode/tree/master/1903-largest-odd-number-in-string) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/prathmesh5bhilare/Leetcode/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## Binary Indexed Tree
@@ -172,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [1021-remove-outermost-parentheses](https://github.com/prathmesh5bhilare/Leetcode/tree/master/1021-remove-outermost-parentheses) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/prathmesh5bhilare/Leetcode/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## Greedy
 |  |
@@ -267,4 +269,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0300-longest-increasing-subsequence) |
+## Bracket Sequences
+|  |
+| ------- |
+| [1021-remove-outermost-parentheses](https://github.com/prathmesh5bhilare/Leetcode/tree/master/1021-remove-outermost-parentheses) |
 <!---LeetCode Topics End-->
