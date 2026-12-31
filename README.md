@@ -281,9 +281,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0206-reverse-linked-list](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0206-reverse-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0237-delete-node-in-a-linked-list) |
 ## Recursion
 |  |
 | ------- |
+| [0206-reverse-linked-list](https://github.com/prathmesh5bhilare/Leetcode/tree/master/0206-reverse-linked-list) |
 | [1922-count-good-numbers](https://github.com/prathmesh5bhilare/Leetcode/tree/master/1922-count-good-numbers) |
 <!---LeetCode Topics End-->
